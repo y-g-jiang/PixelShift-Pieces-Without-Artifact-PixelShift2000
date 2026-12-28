@@ -1,0 +1,1 @@
+# PixelShift-Pieces-Without-Artifact
