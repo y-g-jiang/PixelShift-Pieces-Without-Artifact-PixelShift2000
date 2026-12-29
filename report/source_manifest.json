@@ -1,0 +1,3494 @@
+{
+  "source": "https://huggingface.co/datasets/guochengqian/PixelShift200",
+  "revision": "ae9ab96dc7958cfe7ac4afa03e7dfb045c831b4a",
+  "files": [
+    {
+      "name": "pixelshift_1_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_1_1.ARW",
+      "size": 86295552,
+      "sha256": "9d400f5edea08f6b5f5ee6d8bbd503d40dc9b9e37416c0e59be7c599f8b5a46b",
+      "scene": 1,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_1_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_1_2.ARW",
+      "size": 86295552,
+      "sha256": "b886203417bd45d345676a6f5eac9894d27dea0cf6fd8b141373d4e624d10978",
+      "scene": 1,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_1_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_1_3.ARW",
+      "size": 86295552,
+      "sha256": "ef5002207a15a4f042a7a1cde8f93bf522411d67849ab7eb87cd06d200f67a1f",
+      "scene": 1,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_1_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_1_4.ARW",
+      "size": 86291456,
+      "sha256": "b567d80e9de6dfed932f009f9473dbe7e9e4b69f9fb39a605716df6673ebc1c4",
+      "scene": 1,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_2_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_2_1.ARW",
+      "size": 86025216,
+      "sha256": "3cdab91c08d1f466754c01cf5b75d291b0093cdfd0e5f764cc4f256b04206782",
+      "scene": 2,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_2_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_2_2.ARW",
+      "size": 86025216,
+      "sha256": "d37dc1131f8b615dd2de7d74c221b8fd5f5c0e966ca7610542d6f2e86f09368f",
+      "scene": 2,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_2_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_2_3.ARW",
+      "size": 86025216,
+      "sha256": "80878742f3ca92da7813853945d9f40ca437129806dc209a216182648b14cd8d",
+      "scene": 2,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_2_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_2_4.ARW",
+      "size": 86025216,
+      "sha256": "1985609b5b2a465dc9cd7474a45ea2d4169b8352d6a2f4ddeb5897f0cddb2f11",
+      "scene": 2,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_3_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_3_1.ARW",
+      "size": 85824512,
+      "sha256": "137c2558bdbafb76e9f8874f5e7c8960c3c2ce2f7d0c2f378f1f1f2520e0a644",
+      "scene": 3,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_3_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_3_2.ARW",
+      "size": 85824512,
+      "sha256": "50ecc1404b845c7fcefe02107c00aec77cf72353c3931f870905ad56b83761b1",
+      "scene": 3,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_3_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_3_3.ARW",
+      "size": 85824512,
+      "sha256": "91dde9ebe5d356f641aa1869866ab6c5d91ec8593cfbcb2ce1e488d43d8c19ef",
+      "scene": 3,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_3_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_3_4.ARW",
+      "size": 85824512,
+      "sha256": "a50814fb524c8602604bdd6ae0323479f676703fb3570bd13ee01074086f74b9",
+      "scene": 3,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_4_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_4_1.ARW",
+      "size": 85521408,
+      "sha256": "41bc68039189a8633242e1c11eed3467cda26fe0d400ec2e7b647d7c049e4641",
+      "scene": 4,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_4_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_4_2.ARW",
+      "size": 85521408,
+      "sha256": "e2db75f94af79417b38c8410e5bc068f0f671a214e3d1327e75f92eac7d8d0f2",
+      "scene": 4,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_4_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_4_3.ARW",
+      "size": 85521408,
+      "sha256": "c8670cf1d95556d6d4d2a1447972edf074008d6a4c2f5d3e20130704d1a27658",
+      "scene": 4,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_4_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_4_4.ARW",
+      "size": 85521408,
+      "sha256": "e1fd30ce74bd0f459e4239ae922f50cd438463724bc88968581148e9488f4f3e",
+      "scene": 4,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_5_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_5_1.ARW",
+      "size": 85525504,
+      "sha256": "667106722dd9a95992029adc47db6a2a871742446bc2693ef82d97f34cce8a30",
+      "scene": 5,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_5_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_5_2.ARW",
+      "size": 85525504,
+      "sha256": "944c1d2e872bf4d0365a82749ec4de06c61ca9e723018b7707f4b459d921f109",
+      "scene": 5,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_5_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_5_3.ARW",
+      "size": 85525504,
+      "sha256": "2886e81823b07641183bbfa3879a07c024146edcb22232813f9352768b2d305c",
+      "scene": 5,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_5_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_5_4.ARW",
+      "size": 85525504,
+      "sha256": "3249f5e0e60b4b862a86248538284d66ced5c10b60a2f5026f4093213f62fbf1",
+      "scene": 5,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_6_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_6_1.ARW",
+      "size": 85607424,
+      "sha256": "acd1a222cd06de3b1b6d193380a1410d0cd1cb2eb3be62068a9e5c1b53fbae3d",
+      "scene": 6,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_6_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_6_2.ARW",
+      "size": 85607424,
+      "sha256": "66689d8e8a40fc2286f94cf7b641abc9a3d96c75b1ff53fd5ad7f94bcad02c91",
+      "scene": 6,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_6_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_6_3.ARW",
+      "size": 85607424,
+      "sha256": "b46cc3cede1c794e8b3b7ceadffc417e1a13412af62454d5f3c4bfb15ce12dce",
+      "scene": 6,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_6_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_6_4.ARW",
+      "size": 85607424,
+      "sha256": "9f5ebf3ec6741e1da738e26d4fd18e34bf26e50d64a69b81781c5a8865f01b46",
+      "scene": 6,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_7_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_7_1.ARW",
+      "size": 85619712,
+      "sha256": "6539f4638e10079342b47a14507bf6e4a7f0d2d2a6cb50ec8b53ce90b7ae1cb2",
+      "scene": 7,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_7_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_7_2.ARW",
+      "size": 85623808,
+      "sha256": "5b9c83c8d33c63e6768a4f10af9e3aa83955f62615cfea02d6a3189c4cc4e596",
+      "scene": 7,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_7_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_7_3.ARW",
+      "size": 85623808,
+      "sha256": "a44adc6697a72ff60299c9554a17489591de94ffd796ffc0169f5cc159ca8524",
+      "scene": 7,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_7_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_7_4.ARW",
+      "size": 85623808,
+      "sha256": "0815685032b2624f894f3136ca21ea74c9d94f4844da8c7b09b82f5620db7922",
+      "scene": 7,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_8_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_8_1.ARW",
+      "size": 85636096,
+      "sha256": "32a1b5071ea019af518a4fc3d7d1f4a0df70eec83150fae930f9d5112b8a9949",
+      "scene": 8,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_8_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_8_2.ARW",
+      "size": 85636096,
+      "sha256": "197c06a0d385cbb68649d461adb8c2089a25f2d330b2104734ad27517a24f07d",
+      "scene": 8,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_8_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_8_3.ARW",
+      "size": 85636096,
+      "sha256": "b174ab7cff030a47550c6b0f733909d68b4781cd0b99ea318eded9c9721d42fb",
+      "scene": 8,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_8_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_8_4.ARW",
+      "size": 85636096,
+      "sha256": "5b8d25572ad34e732dad1ffa6ec121e4dedeea5cac6d3e65f3949dc5c217eed6",
+      "scene": 8,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_9_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_9_1.ARW",
+      "size": 85591040,
+      "sha256": "71831d9c33fbeb25ebc2a012d40c372ce6a75cb5e45f77f054d8244a152ef43e",
+      "scene": 9,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_9_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_9_2.ARW",
+      "size": 85591040,
+      "sha256": "e9927a0ea2d06e38dbc660f2d1e67a773985bd7995a87188084cb2bb6945c038",
+      "scene": 9,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_9_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_9_3.ARW",
+      "size": 85591040,
+      "sha256": "eb2cd16d48b93b586109c13941fbc58f711bc88255b3feac4889061124972275",
+      "scene": 9,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_9_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_9_4.ARW",
+      "size": 85591040,
+      "sha256": "c04de05a17b649c30e5d1c139c659932b664b17a0d631e26630d396702db88b9",
+      "scene": 9,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_10_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_10_1.ARW",
+      "size": 85894144,
+      "sha256": "793aeaa8ab2f530663c61e48390e4bcebde5acceda440be2b0bc88830c17605c",
+      "scene": 10,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_10_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_10_2.ARW",
+      "size": 85894144,
+      "sha256": "078ea5833fc7338b16d039f73753515cdd1a306c6f6ca7c27a9c6cd991486c89",
+      "scene": 10,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_10_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_10_3.ARW",
+      "size": 85894144,
+      "sha256": "f17ca32d211451d694d980197fccc5b0e32bfcf14e7fc2735ec658868cdad9e3",
+      "scene": 10,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_10_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_10_4.ARW",
+      "size": 85894144,
+      "sha256": "1382081155dd459095b9f708a2ee2b62805fec6aef04bc8dd5970db93cd82f58",
+      "scene": 10,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_11_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_11_1.ARW",
+      "size": 85722112,
+      "sha256": "79b46a1e49390e6571fb3fde7b20cfe40da58e2075db1f09f13c5f7631b32f74",
+      "scene": 11,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_11_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_11_2.ARW",
+      "size": 85722112,
+      "sha256": "f38daa334cfd3d945860b551cb8d9e03e055ff47b1722e7ba1f624beab139c96",
+      "scene": 11,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_11_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_11_3.ARW",
+      "size": 85722112,
+      "sha256": "9ac5952e4bba55c222bdd5802e2ce4fb900a6d3cdf169a35064a594c81cc287f",
+      "scene": 11,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_11_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_11_4.ARW",
+      "size": 85722112,
+      "sha256": "af31979ed45317555f348f41d3b25c2020c486e3723464baa658a5b3ee5fc99a",
+      "scene": 11,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_12_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_12_1.ARW",
+      "size": 85885952,
+      "sha256": "c5ab76fd96cb4cfadaefc8f5ca81667590e15587cebeed4406d95289759ba520",
+      "scene": 12,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_12_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_12_2.ARW",
+      "size": 85885952,
+      "sha256": "b89793d3d23b1648eba416a80ec111d2a053df83d447b5d57bca8fd5728664e1",
+      "scene": 12,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_12_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_12_3.ARW",
+      "size": 85885952,
+      "sha256": "65daed9d5ed25032435dcf512b1d469f1571ffba7fbcd346c67e626ef6de1fe0",
+      "scene": 12,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_12_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_12_4.ARW",
+      "size": 85885952,
+      "sha256": "60b013cefa1f0b562a92bca1039f96e8b895643154e8370b96607623e6d8e85f",
+      "scene": 12,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_13_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_13_1.ARW",
+      "size": 85648384,
+      "sha256": "1d9ce95804d3433dd2ddef8096e744a0c86e29ee91dcf11948c2b4437f459bb3",
+      "scene": 13,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_13_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_13_2.ARW",
+      "size": 85648384,
+      "sha256": "c57342c003a073f86b9741916ababf29bbe52cf10aacc15b32f6e316591a1a50",
+      "scene": 13,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_13_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_13_3.ARW",
+      "size": 85648384,
+      "sha256": "c4d6e59338709ac936c8360c6572721f00b44dc8493e125b08308d7211a3fcca",
+      "scene": 13,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_13_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_13_4.ARW",
+      "size": 85648384,
+      "sha256": "7e5fa579b7378eecb5af11256954d921ca831531889ab84ee361261bd01aace6",
+      "scene": 13,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_14_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_14_1.ARW",
+      "size": 85623808,
+      "sha256": "240e0a6d014f7495a26cfb2e4c8fe0a3afbe9e3d7f6084d8aa6727fec7debce7",
+      "scene": 14,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_14_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_14_2.ARW",
+      "size": 85623808,
+      "sha256": "b3da603ddc041343277d6717ace04c6b55e5c7583ad4ade1a511dc9cbaa8bf4f",
+      "scene": 14,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_14_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_14_3.ARW",
+      "size": 85623808,
+      "sha256": "ce9c36ac1aa52e704f0058a96b2aa3e8c523717eb4468946a8b10aec00184e62",
+      "scene": 14,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_14_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_14_4.ARW",
+      "size": 85623808,
+      "sha256": "3ee30d3f265a9cf5cab3f67a63fda7ad823a14c03e2395d698dc1445891095bf",
+      "scene": 14,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_15_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_15_1.ARW",
+      "size": 85570560,
+      "sha256": "bb723af4c7ce97a00fd7d4723a75aa45ba450f575fe6c9b4d65d2233c9d53311",
+      "scene": 15,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_15_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_15_2.ARW",
+      "size": 85570560,
+      "sha256": "12e474e61f9b6e081c81fb99fd321e6ed64df8bdd5ca69acb8c38a6715243266",
+      "scene": 15,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_15_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_15_3.ARW",
+      "size": 85570560,
+      "sha256": "f62de076559481fb5d9f787c6515af99ec9bc5003141e42cb6734d1a46110dc3",
+      "scene": 15,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_15_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_15_4.ARW",
+      "size": 85570560,
+      "sha256": "1f8b7926daceaac8c41400788d9414cf1b939bffb2514ea0596498d3396fd9a2",
+      "scene": 15,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_16_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_16_1.ARW",
+      "size": 85619712,
+      "sha256": "b089dcdb9fdd914781bc788b447c488d4eb1d8291decc57733b98f7f7a9bc94b",
+      "scene": 16,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_16_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_16_2.ARW",
+      "size": 85619712,
+      "sha256": "c39b7017fae599cb6de149b5b6aa1fd88c29234c86a224a2a0f702474f816446",
+      "scene": 16,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_16_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_16_3.ARW",
+      "size": 85619712,
+      "sha256": "e5fa113a1c8d0adddd63766c9fcec176b3f82f49766a0c78734e0e65c657194d",
+      "scene": 16,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_16_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_16_4.ARW",
+      "size": 85623808,
+      "sha256": "9fc97ce4107ec35de3de10ac68be4b3f1ed263f8a6ede821830c6033b8a2d623",
+      "scene": 16,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_17_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_17_1.ARW",
+      "size": 85640192,
+      "sha256": "2d534f740528e74972aafd55930fdeea05cf2eb4f6537836cb1e279434b14b38",
+      "scene": 17,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_17_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_17_2.ARW",
+      "size": 85640192,
+      "sha256": "89871b7d28120fc31fff64debb8ecaf1b04abbb2a4738d26d1ab2f5d966144b3",
+      "scene": 17,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_17_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_17_3.ARW",
+      "size": 85640192,
+      "sha256": "9d501c6f7d4a3e1493b2a1e39975fab3643a2bc9dadc964ddb1b349681e9766f",
+      "scene": 17,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_17_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_17_4.ARW",
+      "size": 85640192,
+      "sha256": "f8f08132b2550cc9cd9d6272fc18e17033cd0db8f30aa7ef884605403a995c92",
+      "scene": 17,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_18_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_18_1.ARW",
+      "size": 85668864,
+      "sha256": "728ba2b0c4938d149c6ef5aba40f246d560823aa44af119d399342b3a936453b",
+      "scene": 18,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_18_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_18_2.ARW",
+      "size": 85668864,
+      "sha256": "b32372f7e89a7e5b2b9cdb324988da16c3705f109e23dc241e2c9b7159dc9755",
+      "scene": 18,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_18_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_18_3.ARW",
+      "size": 85668864,
+      "sha256": "9b4a686f8df317cfc8661b66f94c53860515359a6147152e183c82f1302e9958",
+      "scene": 18,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_18_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_18_4.ARW",
+      "size": 85668864,
+      "sha256": "4d764ac7211985334fa29649555aeb86b4a4936cbfd38c52d35ee44db8b6c655",
+      "scene": 18,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_19_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_19_1.ARW",
+      "size": 86041600,
+      "sha256": "4b1ee33e5de0bc3ffdc7c4c97fb38353b9f0649fac96b375a20571f16c3c68ec",
+      "scene": 19,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_19_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_19_2.ARW",
+      "size": 86041600,
+      "sha256": "f363da413c9ffc4904fe166c12cd34da738baa6f98fc0f5dd7e82e7b756c29bb",
+      "scene": 19,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_19_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_19_3.ARW",
+      "size": 86041600,
+      "sha256": "c3bda408331ffbc8d4abe1412c265c33b45ae57cc8bfb5355ded0f375e1096de",
+      "scene": 19,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_19_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_19_4.ARW",
+      "size": 86041600,
+      "sha256": "35685894e629c3192341bed7616b67b7ce01e1f90b88074e4a67129b4750bb9a",
+      "scene": 19,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_20_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_20_1.ARW",
+      "size": 85636096,
+      "sha256": "d32f14c3743b37d488afcc7cad016a400e700834a2a63ee3efbb7ccd7a7cb318",
+      "scene": 20,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_20_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_20_2.ARW",
+      "size": 85636096,
+      "sha256": "4ff94e783f06628acd1c74196ada54d7373770252af88756df575515e291c20d",
+      "scene": 20,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_20_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_20_3.ARW",
+      "size": 85636096,
+      "sha256": "11802a5514e0c99965b0d9e0b7f76d442ce5d7f2436542823f53fc61981fea53",
+      "scene": 20,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_20_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_20_4.ARW",
+      "size": 85636096,
+      "sha256": "bf7ba8bffcce4a84f7153434a39e0ef057faa365fda9d005d0c4eed197563d57",
+      "scene": 20,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_21_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_21_1.ARW",
+      "size": 85652480,
+      "sha256": "fbb85ebe431acd49830f033cbc3b7601d7b75a4cf8e4576ecd4b87ee2922888e",
+      "scene": 21,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_21_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_21_2.ARW",
+      "size": 85652480,
+      "sha256": "82a27c0e19022ac8df163c7a9931b6c9acffd947d5afa64086846a5c5d796837",
+      "scene": 21,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_21_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_21_3.ARW",
+      "size": 85652480,
+      "sha256": "44d7825d619908cbb6cec51ebd1e52658f293eefe24cc0e4f71a145bd9f7c000",
+      "scene": 21,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_21_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_21_4.ARW",
+      "size": 85652480,
+      "sha256": "f56b6edb552d6b3b9642ab2da438ead973461a5917c86e23b8bb4411e6a3b9b7",
+      "scene": 21,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_22_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_22_1.ARW",
+      "size": 85599232,
+      "sha256": "baaa02d688a3df0ecdb66510d1f2a362fbe5eb9a7ddb4ab33c84882cddc63068",
+      "scene": 22,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_22_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_22_2.ARW",
+      "size": 85599232,
+      "sha256": "f3f85da9aeb6c1c0d4d7fb0e09f5d6631a59130211d2756fe191bfd74ebdacdb",
+      "scene": 22,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_22_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_22_3.ARW",
+      "size": 85599232,
+      "sha256": "27cc7f72c5837fe1e854210f249fb3d602075a70ca1e482261bb26dfcb50c3a7",
+      "scene": 22,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_22_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_22_4.ARW",
+      "size": 85599232,
+      "sha256": "c7045f8df8852072325467b9c461ad5882e05f0b091b23d6061d0774f4c6b5ec",
+      "scene": 22,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_23_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_23_1.ARW",
+      "size": 85808128,
+      "sha256": "7c02951b2b099d5db33b79709f23d1c198e26cfad2e9712280437800a350424d",
+      "scene": 23,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_23_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_23_2.ARW",
+      "size": 85808128,
+      "sha256": "05120bcd6d9fc6722ac6e7ec1ff69b107c2723fccefb7f505b5c21dfec4155e5",
+      "scene": 23,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_23_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_23_3.ARW",
+      "size": 85808128,
+      "sha256": "af6f739d2ec2f4b91f839db552e7958462a4c4a262dd4de24b4935480a4951b1",
+      "scene": 23,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_23_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_23_4.ARW",
+      "size": 85808128,
+      "sha256": "fdf6f776bed1f32a7b5b7936bff268d8305370ed9d8464501193ac59608d156e",
+      "scene": 23,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_24_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_24_1.ARW",
+      "size": 86103040,
+      "sha256": "4d0603fe3ff450fd5e7addf045feb987dd8a186e4d8fbb00a99504936e4ba624",
+      "scene": 24,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_24_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_24_2.ARW",
+      "size": 86103040,
+      "sha256": "f201893c1882e4c3e1e1ef010bcb94a1b14cbb42739a3c62523ae9949927e460",
+      "scene": 24,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_24_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_24_3.ARW",
+      "size": 86103040,
+      "sha256": "8e61a0bb7e4755134ec9348c1711906db155022accb870653c54c78daa9ead15",
+      "scene": 24,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_24_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_24_4.ARW",
+      "size": 86103040,
+      "sha256": "8774279b544bfef0e718c564ec20280a143c908f447f05f5cd69b4545e2eba18",
+      "scene": 24,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_25_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_25_1.ARW",
+      "size": 86197248,
+      "sha256": "e020f9785a1c5c33b308413b7d9c8180cc110668fd3e009c6828c8ab5f20681f",
+      "scene": 25,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_25_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_25_2.ARW",
+      "size": 86197248,
+      "sha256": "f8b3853047d91d054101013a1d2377ad0c0c3d435fef6026f446a40e18eedc75",
+      "scene": 25,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_25_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_25_3.ARW",
+      "size": 86197248,
+      "sha256": "5fd79c9408c60308ad6cce0b558b7bf0b5db39369ea55367f6b71e7362951bfd",
+      "scene": 25,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_25_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_25_4.ARW",
+      "size": 86197248,
+      "sha256": "57f955c462217d1344481309d95755eec58b3c2eb08520d7bf3cab92476314b5",
+      "scene": 25,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_26_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_26_1.ARW",
+      "size": 86230016,
+      "sha256": "c935095dfbc9d47827ee4cef0aabb931f26e7cd986bbf9caf19eb60261c8854f",
+      "scene": 26,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_26_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_26_2.ARW",
+      "size": 86230016,
+      "sha256": "d342bb61c853a21bc0100d5411a653505a11cfa1bfb4db6f857024a4b0289317",
+      "scene": 26,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_26_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_26_3.ARW",
+      "size": 86230016,
+      "sha256": "941e2592aed9f5fbe7e456a1ba05a9a53de53b70ed693ca104981ba41f6a39d7",
+      "scene": 26,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_26_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_26_4.ARW",
+      "size": 86230016,
+      "sha256": "fade1435cfcff0815f1ceca67b1a50fb3eb754c25d1c0f83a21d9958d966557d",
+      "scene": 26,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_27_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_27_1.ARW",
+      "size": 85857280,
+      "sha256": "d047d46dace45108069b64971ac6b79f6d54bb7a71807ef382dbe5db5f673ce7",
+      "scene": 27,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_27_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_27_2.ARW",
+      "size": 85857280,
+      "sha256": "dc6f805cc853ad6e758b82b5a8ce83f441303be857ab60f01786242c6108988a",
+      "scene": 27,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_27_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_27_3.ARW",
+      "size": 85857280,
+      "sha256": "e65b8dc719935f5e8bb702e7a49b51cb4bd1934353b989dbe8db257513787936",
+      "scene": 27,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_27_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_27_4.ARW",
+      "size": 85857280,
+      "sha256": "7073e6624596a386a1a5e7a713e9f56558c697fd9205296898decf7087b3de95",
+      "scene": 27,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_28_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_28_1.ARW",
+      "size": 85627904,
+      "sha256": "1b5c72a2c9c2a29ca2dfea38a6723854ba8d7224a5dd2496cbd3711684858045",
+      "scene": 28,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_28_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_28_2.ARW",
+      "size": 85632000,
+      "sha256": "a1513138cd1dbf143522de0986168552c68824a87e9376d2436d8b26dab0aefd",
+      "scene": 28,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_28_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_28_3.ARW",
+      "size": 85627904,
+      "sha256": "235b465cbed1c36caad2f281e9891d51855f1ebe6429f4fa3e021202dcb4e586",
+      "scene": 28,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_28_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_28_4.ARW",
+      "size": 85632000,
+      "sha256": "b86ed4a7496b33d64f2a68b8277800a9bd36d2df821548fe7f294429b556dfc0",
+      "scene": 28,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_29_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_29_1.ARW",
+      "size": 85685248,
+      "sha256": "b862e090a7c7773483f829dc5db9cb498323b3f92fc05e027f10fcae9276d6b4",
+      "scene": 29,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_29_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_29_2.ARW",
+      "size": 85685248,
+      "sha256": "064840423a6152c4d2a364302b4f5d8ca8154fefa980186ef60a8adfd31fa629",
+      "scene": 29,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_29_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_29_3.ARW",
+      "size": 85685248,
+      "sha256": "8a752cac91c7a514b9b20d9d90b103ab772681116d671486d433712616443bd8",
+      "scene": 29,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_29_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_29_4.ARW",
+      "size": 85685248,
+      "sha256": "778e7f7ffcb3010f000e9ba3eba31ced5671f4ba14562d88d779b2532468fc2e",
+      "scene": 29,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_30_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_30_1.ARW",
+      "size": 86045696,
+      "sha256": "0d3298d916c35f283e43cbbd4b328ec4b96f9b7980d33a37a395ae8ea231673d",
+      "scene": 30,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_30_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_30_2.ARW",
+      "size": 86045696,
+      "sha256": "ea8e03266fa012ac31e55aa8a26eef00a396d205d98a389fd414c5b210efb9f8",
+      "scene": 30,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_30_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_30_3.ARW",
+      "size": 86045696,
+      "sha256": "297fc3c72dcc1718b696343a5986e119d8b4f349506f34340950adb5207fe2a7",
+      "scene": 30,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_30_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_30_4.ARW",
+      "size": 86045696,
+      "sha256": "40f1e14496bc7e1c207243ea250ddc20e8a304eac9236e03eae5794e0bbd340e",
+      "scene": 30,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_31_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_31_1.ARW",
+      "size": 85824512,
+      "sha256": "754e909024c1c9f47e56b6708d55759971580c41e5cb36320e85f143ebeacb89",
+      "scene": 31,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_31_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_31_2.ARW",
+      "size": 85824512,
+      "sha256": "4bb4568992aaae5d1083d228c508a721cbc951aa6445ceb8b168152ab9f780dc",
+      "scene": 31,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_31_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_31_3.ARW",
+      "size": 85824512,
+      "sha256": "c304a8a389d1f22872a5214c5331df21e2f94dbb3025d078f6723ee252bddb81",
+      "scene": 31,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_31_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_31_4.ARW",
+      "size": 85824512,
+      "sha256": "f61697af08aed5b4a9d037388d8659206b85a9d2327eeaf36497670f75e3a6d6",
+      "scene": 31,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_32_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_32_1.ARW",
+      "size": 85615616,
+      "sha256": "c02ba5f304204e01da5850ae2e0ca4c3946b3cef67de1b9d1e5f1260069cfa38",
+      "scene": 32,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_32_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_32_2.ARW",
+      "size": 85615616,
+      "sha256": "9853994597b8c7928df36cf0e7bc63b9dc78e0cf5cb318638ea462965956bc86",
+      "scene": 32,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_32_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_32_3.ARW",
+      "size": 85615616,
+      "sha256": "7602af2de92534159e42408b36ee515f5ac29dbd04a31b763bb6f6696097c896",
+      "scene": 32,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_32_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_32_4.ARW",
+      "size": 85615616,
+      "sha256": "851a35c58e1528915f018e17dfcf1bcdc58b7deacdbbc342fd76a0aa895349da",
+      "scene": 32,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_33_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_33_1.ARW",
+      "size": 86221824,
+      "sha256": "3e5b8e3ea6ff36d9dfb805abd38851152cf89aeaa46a613e9374d89a81c23238",
+      "scene": 33,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_33_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_33_2.ARW",
+      "size": 86221824,
+      "sha256": "7a3f42eee01b2206f4ecb3a3ab588d04d02414afacafd29ba82954c87f207df1",
+      "scene": 33,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_33_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_33_3.ARW",
+      "size": 86221824,
+      "sha256": "47bf023b50d85de383cec87e41e2488516c5c44758195baa388c6b89d69a3f7f",
+      "scene": 33,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_33_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_33_4.ARW",
+      "size": 86221824,
+      "sha256": "5951618903a92233d0f234dac0159850ab279b40885946f8ac302c17989955c8",
+      "scene": 33,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_34_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_34_1.ARW",
+      "size": 85943296,
+      "sha256": "8639efe8c351dbfd9237317763bc280d9a5f5e9896482a384661b5fb2cad2330",
+      "scene": 34,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_34_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_34_2.ARW",
+      "size": 85943296,
+      "sha256": "6b349f7732eba620061508ff3b4a0f2c90435f8e725b1fdf15bffb282795af61",
+      "scene": 34,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_34_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_34_3.ARW",
+      "size": 85943296,
+      "sha256": "215a499d2e51ac1c5ee0991088c72c00b9a87214a518873abe7bd5fec4e0187f",
+      "scene": 34,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_34_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_34_4.ARW",
+      "size": 85943296,
+      "sha256": "a5a6c3b5ebb7f19bb298112d6878dd58cb09fecfe26d519aa7bb2f1902774f55",
+      "scene": 34,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_35_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_35_1.ARW",
+      "size": 86410240,
+      "sha256": "2bcb8e27f82317b4a18017a23ee636840e85c7b0429434da438b249ba1cb0c8a",
+      "scene": 35,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_35_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_35_2.ARW",
+      "size": 86410240,
+      "sha256": "8d3b17dbe86358d7f91751bf07e1cc99ec336288f55266d44256bcbe7a72e92a",
+      "scene": 35,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_35_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_35_3.ARW",
+      "size": 86410240,
+      "sha256": "3a18a7f0ba72fc11cfd97c02754ca3c0cb68655e8cc7a2a80086fbe06b3958a2",
+      "scene": 35,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_35_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_35_4.ARW",
+      "size": 86410240,
+      "sha256": "b0b37ef771c0ffc55e539983b4567881b061893e2894625a5b3b68323bf2ca0b",
+      "scene": 35,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_36_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_36_1.ARW",
+      "size": 86008832,
+      "sha256": "96844ba4126c984cf648277c4478a6bfd350f5e1e90d83a49b0adfc6490b4272",
+      "scene": 36,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_36_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_36_2.ARW",
+      "size": 86008832,
+      "sha256": "b12886f7b7d9e299f494b33663e911eb3682592032e079f97909733eaf4887d8",
+      "scene": 36,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_36_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_36_3.ARW",
+      "size": 86008832,
+      "sha256": "0c29b7ed4b3817c06e4d6d653e44ccba99a0eacbcec901ed13105d24f1a9d42b",
+      "scene": 36,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_36_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_36_4.ARW",
+      "size": 86008832,
+      "sha256": "8722ce3df34793171fa9393a84da23c7edbe2085bd7452c2b4f28a7b308b91e8",
+      "scene": 36,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_37_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_37_1.ARW",
+      "size": 85574656,
+      "sha256": "4ca0737585c517a6a2f3693d82583b265d23c4db4e5b999c53dc620388993c1b",
+      "scene": 37,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_37_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_37_2.ARW",
+      "size": 85574656,
+      "sha256": "0813ee07b8b3147b34d261fa8d15e3e574da0b8ee366d8d945f16e3c9369f193",
+      "scene": 37,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_37_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_37_3.ARW",
+      "size": 85574656,
+      "sha256": "45d58edd82d1807d2cfa0843997889ee864bd0fb0796d6701d13a1f7d169508a",
+      "scene": 37,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_37_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_37_4.ARW",
+      "size": 85574656,
+      "sha256": "61318ecda0ef793d2881beba2e51898d97dded7b09da89a31ec7256e7d5d492a",
+      "scene": 37,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_38_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_38_1.ARW",
+      "size": 85656576,
+      "sha256": "71fd8080fca5a22b1aa4c8b98c82e3ac0caf5ea4f283cbbe2d621e64be8b48a1",
+      "scene": 38,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_38_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_38_2.ARW",
+      "size": 85656576,
+      "sha256": "1a927c705a2c62736586282f7015543ccb4d5391e33985b9399184995f176d69",
+      "scene": 38,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_38_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_38_3.ARW",
+      "size": 85656576,
+      "sha256": "cb0318826718fe7ead886396dbb115ee958dae3dbf3f4341fdde7a7e1406f7ac",
+      "scene": 38,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_38_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_38_4.ARW",
+      "size": 85656576,
+      "sha256": "0464bfb3b6de8c0fe0c8ab8d634d00659fc4328a765bf7a2f2cc11fbd1c268bc",
+      "scene": 38,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_39_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_39_1.ARW",
+      "size": 85533696,
+      "sha256": "10f3d40598b4e11c24c157424349bb9f495ab8aa5f991f359c1715edd1e7f422",
+      "scene": 39,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_39_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_39_2.ARW",
+      "size": 85533696,
+      "sha256": "40ff7b5f9957c387892fe5f63356333f7b03d1b2583a54cae9dbae40feaf5f09",
+      "scene": 39,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_39_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_39_3.ARW",
+      "size": 85533696,
+      "sha256": "ff4a48fdd461b91e0167546935eb1902311c2701df82fbf7f9c2baaa6b13ee66",
+      "scene": 39,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_39_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_39_4.ARW",
+      "size": 85533696,
+      "sha256": "b633fd4b9f0cdae0061b09b36d8ffc2249face48095f4406400261c002a135dc",
+      "scene": 39,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_40_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_40_1.ARW",
+      "size": 85722112,
+      "sha256": "078bf3e940108084f8a8e7d26e29f4a65465a34d4dec0fdafd6f973c9ef0f3a5",
+      "scene": 40,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_40_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_40_2.ARW",
+      "size": 85722112,
+      "sha256": "791b9b8349d9a97950c4357320a3a9c4709fa42a30012de484e2e9610843b856",
+      "scene": 40,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_40_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_40_3.ARW",
+      "size": 85722112,
+      "sha256": "26d2103c1eecb181e5bd37d82b32d7b39d50193ac4fb0bbb8d8be95545e72d07",
+      "scene": 40,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_40_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_40_4.ARW",
+      "size": 85722112,
+      "sha256": "b8bb7e291a17b6953207a11af4584787f367e6bdb0a9c8cecd3044b27f1549fc",
+      "scene": 40,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_41_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_41_1.ARW",
+      "size": 85685248,
+      "sha256": "e5e89bc82bc5b6b02e5128abeac6de549784149aabcb3d2752694082f324717b",
+      "scene": 41,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_41_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_41_2.ARW",
+      "size": 85685248,
+      "sha256": "06e8a0e3efd7c278e2576c166226c35e2dc044d44a115e71e1ef10c01d186a42",
+      "scene": 41,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_41_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_41_3.ARW",
+      "size": 85685248,
+      "sha256": "7860d2a9b3b8f7403ac7de9824f7e14b1cfb0f70c039d81c2ea731359ab3c3ce",
+      "scene": 41,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_41_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_41_4.ARW",
+      "size": 85685248,
+      "sha256": "0f8c71ffdf06237a2236d57dfe7631f37cbbb05c633d5b4042615a0a77bf9bdd",
+      "scene": 41,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_42_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_42_1.ARW",
+      "size": 85701632,
+      "sha256": "88648f19934f4ffeade96d4ba9530ddabc910c815214f7e4687fedcf6abd3a36",
+      "scene": 42,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_42_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_42_2.ARW",
+      "size": 85701632,
+      "sha256": "fc0a0f9ba2f7471706037563eefd32deda77c2f7014b78c1d06c503381b927b6",
+      "scene": 42,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_42_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_42_3.ARW",
+      "size": 85701632,
+      "sha256": "4e1b032f01a857a0d96036c6d41bf82d09870bf6ea8bad7f5bb8db6a55fbc944",
+      "scene": 42,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_42_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_42_4.ARW",
+      "size": 85701632,
+      "sha256": "a03d698f8c5de8c69d137363e11f6ae23891a29b3f68ece3daf4847fc241de75",
+      "scene": 42,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_43_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_43_1.ARW",
+      "size": 85562368,
+      "sha256": "3bd47c7806e7ed36fe05709bc9808d5f9eb7c80c4d36382fce2871b07070c1a8",
+      "scene": 43,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_43_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_43_2.ARW",
+      "size": 85562368,
+      "sha256": "3ea3c5b27ad8b3c6727ddce5361d59bceb5f46a7c096d6a597f9a01fb8310112",
+      "scene": 43,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_43_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_43_3.ARW",
+      "size": 85562368,
+      "sha256": "83776fc6cec9dd7fd99abd15a7ec4f1e7dc5af7362280ae48ab0b5c30233bb30",
+      "scene": 43,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_43_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_43_4.ARW",
+      "size": 85562368,
+      "sha256": "87d5832eb51431acd42e9afce9b6c937ecdf242911502294520fbfdf0bdd0056",
+      "scene": 43,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_44_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_44_1.ARW",
+      "size": 85607424,
+      "sha256": "d9412530dce8e47f9075608c3cbd9619d91179bb3c4c7f5739494266e466e718",
+      "scene": 44,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_44_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_44_2.ARW",
+      "size": 85607424,
+      "sha256": "da9e9c2c9e567d67867114a01e223178755939135c8beeda7031965d33089c96",
+      "scene": 44,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_44_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_44_3.ARW",
+      "size": 85607424,
+      "sha256": "f49f2583edc588e5775b3d12346b694c0e3f8e39f8577eabf1771afe642c1cdb",
+      "scene": 44,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_44_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_44_4.ARW",
+      "size": 85611520,
+      "sha256": "f3850f62361f8134326dec26ac9cf318803ac91fc260d83dae0617acaa65097d",
+      "scene": 44,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_45_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_45_1.ARW",
+      "size": 85726208,
+      "sha256": "1553f6bd98907c6fd9e4159d961c8d37c86d5dda8c00cb4d40252fb4b9fe4f69",
+      "scene": 45,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_45_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_45_2.ARW",
+      "size": 85726208,
+      "sha256": "abf597fa59dab25166404e8d395c9573a11c4cee08a78083e27dea12a3787cb7",
+      "scene": 45,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_45_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_45_3.ARW",
+      "size": 85726208,
+      "sha256": "4100bc9bcb7c9db10ecd872fc460f69c43d5aa89ed0c96ca9e6e74885eecf317",
+      "scene": 45,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_45_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_45_4.ARW",
+      "size": 85726208,
+      "sha256": "33ce954887dd83f30ef2c1c73e3df47d10806a2d1888b325e6c2b01203b14802",
+      "scene": 45,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_46_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_46_1.ARW",
+      "size": 86180864,
+      "sha256": "bfe7a2965f09034b5c8c296d2ccfff4bf0e3305045fb83b7faf493fc964adf90",
+      "scene": 46,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_46_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_46_2.ARW",
+      "size": 86180864,
+      "sha256": "1b6c07f12e1d8c7569911c6850f20e60cad4a3e552368cd2b4663b96668d6e1a",
+      "scene": 46,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_46_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_46_3.ARW",
+      "size": 86180864,
+      "sha256": "1facef9557932beb671b664a970409618c6d4f1dabc8c6ea95657cba9036fd5b",
+      "scene": 46,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_46_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_46_4.ARW",
+      "size": 86180864,
+      "sha256": "0bcf87354851e184def27e31d7d22944771a9578f450482da838320899e275cb",
+      "scene": 46,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_47_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_47_1.ARW",
+      "size": 85685248,
+      "sha256": "a93f7840e68393258c533bb2f433be8c3cf3ffdbb65d432766cd27d40d162700",
+      "scene": 47,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_47_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_47_2.ARW",
+      "size": 85685248,
+      "sha256": "c7eb712368bcd7fa8958fc4382ea7f063e4d8a732646ef6876fb60d3ee76000c",
+      "scene": 47,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_47_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_47_3.ARW",
+      "size": 85685248,
+      "sha256": "2b1e92f49a9ebd0f55f627b5fcf2e97163b07f52183dcd7fbb1142253407d90e",
+      "scene": 47,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_47_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_47_4.ARW",
+      "size": 85685248,
+      "sha256": "1f1024c9dddb5676487132a13027f751bcb07ca1bdf19f93d9af163e87688e21",
+      "scene": 47,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_48_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_48_1.ARW",
+      "size": 85840896,
+      "sha256": "49b43386f4823492f760333609baf9d93bbecbce8812e82efd74315290122856",
+      "scene": 48,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_48_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_48_2.ARW",
+      "size": 85840896,
+      "sha256": "d842e40ccb64bf7873faf3467f199f35f6b5b5cc75d36e34517e1af798d607be",
+      "scene": 48,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_48_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_48_3.ARW",
+      "size": 85840896,
+      "sha256": "0c179e62543a1a8968c1d371f50c76003d9e93b00dc6e17b644795b97abe824c",
+      "scene": 48,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_48_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_48_4.ARW",
+      "size": 85840896,
+      "sha256": "d9737a164213ed88822752ce72dfa94147932ba84ca9bb3f13bc94783c7d054e",
+      "scene": 48,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_49_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_49_1.ARW",
+      "size": 85619712,
+      "sha256": "7b9271b3e607bac6c0696642bbc681e21165767b49dffc5470878f65469e0bf2",
+      "scene": 49,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_49_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_49_2.ARW",
+      "size": 85619712,
+      "sha256": "79a669452e394c800e16c68b91adf5e3ceede11701f74c5c98ae18f083760d6e",
+      "scene": 49,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_49_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_49_3.ARW",
+      "size": 85619712,
+      "sha256": "d7d509dcccfd12c1ed747afa9343bcfc9956d6fa748bdd422648554c3391070c",
+      "scene": 49,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_49_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_49_4.ARW",
+      "size": 85619712,
+      "sha256": "79d3d73b833a1c816c9764072c0bfa9418d88401cd4e352218d3d29126641372",
+      "scene": 49,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_50_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_50_1.ARW",
+      "size": 85705728,
+      "sha256": "88bea621e773c3e1dc3dada6efb6b41691e5f5da94ac3a8f5d921f679cddb212",
+      "scene": 50,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_50_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_50_2.ARW",
+      "size": 85705728,
+      "sha256": "50d293e0b1bfe4065decbbb18d94085e703454f01dceb145b4c9647785df2593",
+      "scene": 50,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_50_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_50_3.ARW",
+      "size": 85705728,
+      "sha256": "ada29d0517d6fda417245e226b3c11dbc9b024914f66b9b9c5f0bd97d585f0ca",
+      "scene": 50,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_50_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_50_4.ARW",
+      "size": 85705728,
+      "sha256": "f133edbaf85ff37731ba249b0f6c3be297aef5bd5cfd79d23538592913c64bde",
+      "scene": 50,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_51_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_51_1.ARW",
+      "size": 85591040,
+      "sha256": "1f890d9dce2e70212039a832496b0886574a1097655ad88cc98432769270d6b8",
+      "scene": 51,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_51_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_51_2.ARW",
+      "size": 85586944,
+      "sha256": "1b2e394ed943b86168f9aa870a8aebdc597505a4a4185c161c081d13c9c27f47",
+      "scene": 51,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_51_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_51_3.ARW",
+      "size": 85586944,
+      "sha256": "bb21803cbab3fd7cdcba7c7f9cb29b593536024ab7dbe059b026dd6b6aee2660",
+      "scene": 51,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_51_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_51_4.ARW",
+      "size": 85591040,
+      "sha256": "3b92a4826e1351590d2008308386e19e3d1f48f43c7d8eeb1389ff6caa1aefbe",
+      "scene": 51,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_52_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_52_1.ARW",
+      "size": 85619712,
+      "sha256": "16bc8df88e2ef0ec037a9b192a5a6da35a3dd4e0c454dc4fbba2975073f37142",
+      "scene": 52,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_52_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_52_2.ARW",
+      "size": 85619712,
+      "sha256": "93c003210c6d557fac4b811f6ffd0ab0145eec0e95a05952c71ee19b4e13bacd",
+      "scene": 52,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_52_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_52_3.ARW",
+      "size": 85619712,
+      "sha256": "a4a2ba84b953650bc8f76b4ebbc4812601c9dfd9c586cfe8ef9ad88121606013",
+      "scene": 52,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_52_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_52_4.ARW",
+      "size": 85619712,
+      "sha256": "ec71e6b725a8948a1c227ff4ba4b266f772a7d8e7fcdd620cf9a7a48d54d0563",
+      "scene": 52,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_53_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_53_1.ARW",
+      "size": 85898240,
+      "sha256": "de98987d96ef30e35852513667619ffb867ec4b5c9fd857097a0971d8acbd952",
+      "scene": 53,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_53_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_53_2.ARW",
+      "size": 85898240,
+      "sha256": "35ee3aeb8452a0c772bc7255c666524ad4ba3547dec0ae1dbb224f66d48c13f4",
+      "scene": 53,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_53_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_53_3.ARW",
+      "size": 85898240,
+      "sha256": "eeb70a2334b739096fb915b4fe904be2c0dfddb67d8b814779b9452dd3a0c8a1",
+      "scene": 53,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_53_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_53_4.ARW",
+      "size": 85898240,
+      "sha256": "6ae44a17420a7d38a80311f149d51b149d39dca66c07d011fa6df78a1bc93ec5",
+      "scene": 53,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_54_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_54_1.ARW",
+      "size": 85607424,
+      "sha256": "a669b556fdaa7efb713da3358d3172e0b8714c59812658677f3d2f446ca7be6a",
+      "scene": 54,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_54_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_54_2.ARW",
+      "size": 85607424,
+      "sha256": "2dd87329c5918ca09d05ed8a1d4c2dcb18072e9937d70b6ac0de50b666d6f901",
+      "scene": 54,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_54_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_54_3.ARW",
+      "size": 85607424,
+      "sha256": "44a0c31ca0eeebb3a6012101e44fb13120eaba49f0941f686ee31b4af5eb1d03",
+      "scene": 54,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_54_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_54_4.ARW",
+      "size": 85607424,
+      "sha256": "4072257cb974c44008bcf7ff26c82f90eb6c92910bd0c67ac344e88ebbcd678a",
+      "scene": 54,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_55_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_55_1.ARW",
+      "size": 85623808,
+      "sha256": "58c553b470fc89b6508cf370c5883d702e14528ddf86fd91e631f0bf1db3718b",
+      "scene": 55,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_55_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_55_2.ARW",
+      "size": 85623808,
+      "sha256": "746f59bd49729472e90b8ff89755187389678bd6db907a05760a5e93d32ed4d5",
+      "scene": 55,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_55_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_55_3.ARW",
+      "size": 85623808,
+      "sha256": "b34008f45dd703b849bd9c44b52940a10f87dbdbd320c8c212baaef7c05e99c2",
+      "scene": 55,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_55_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_55_4.ARW",
+      "size": 85623808,
+      "sha256": "ba70fbe8e3b7780b1dd0cd80d3264dd1033bbd7982c28de666a579f3c384bdbe",
+      "scene": 55,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_56_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_56_1.ARW",
+      "size": 86066176,
+      "sha256": "2608fa056d3e48176de05943f0652c79c2ef07a9d1e0d4cdfcdf17b12111af1b",
+      "scene": 56,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_56_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_56_2.ARW",
+      "size": 86066176,
+      "sha256": "3b00655891c99837406895394a342acefe36a2282b91c6689cec39c9fd2a7926",
+      "scene": 56,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_56_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_56_3.ARW",
+      "size": 86066176,
+      "sha256": "ca7855160b552eb2136ce16f29286ac2e068aa0d0cf211c62e7e36d59269e571",
+      "scene": 56,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_56_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_56_4.ARW",
+      "size": 86066176,
+      "sha256": "d3806b4e4c3b7263acaeac9069972cd638eedcf672f5bb591bca88f45fe9ebb2",
+      "scene": 56,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_57_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_57_1.ARW",
+      "size": 85881856,
+      "sha256": "5c2d2f8da69601dc73d7ff7d73f926e592634c30d7e4217efaf91a4ae84df5d5",
+      "scene": 57,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_57_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_57_2.ARW",
+      "size": 85881856,
+      "sha256": "b24277c852afa70348fa7947e30541b8643e44413f673c9c0b42d149280073ce",
+      "scene": 57,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_57_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_57_3.ARW",
+      "size": 85881856,
+      "sha256": "cf32b34aa6a91b0fde65192b6f29fe9461e7d3c836184f53938f182a364fc708",
+      "scene": 57,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_57_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_57_4.ARW",
+      "size": 85881856,
+      "sha256": "8c7f847627647fb008147c127dfce5c47bdbaa9f9cb7ed5b7e365ca43bc3aff7",
+      "scene": 57,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_58_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_58_1.ARW",
+      "size": 85685248,
+      "sha256": "1ec54aa29afdfb4e641ee9943039fbed42bbedc84fbe687889e39686e1f71b96",
+      "scene": 58,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_58_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_58_2.ARW",
+      "size": 85685248,
+      "sha256": "9032c94d7cbcea5af1658fec12b8bbd76c7b2f7032a4ee7965c76bff4513b74c",
+      "scene": 58,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_58_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_58_3.ARW",
+      "size": 85685248,
+      "sha256": "a514f994cd4573a2d6ccf137915d90b9b2b68bf8e357e22dbb312fa611e2c20f",
+      "scene": 58,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_58_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_58_4.ARW",
+      "size": 85685248,
+      "sha256": "3e3a7466d502fa504318430d9b5ccdad0f9c7bace2f741e73ddfc20402e73915",
+      "scene": 58,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_59_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_59_1.ARW",
+      "size": 85537792,
+      "sha256": "5d213f2a741f891f42faf9a72442e412dabb1de670d3886425765b06b5450e93",
+      "scene": 59,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_59_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_59_2.ARW",
+      "size": 85541888,
+      "sha256": "a102c1932913146b00a2412cd58e798ffd58c85014cc6b2542b089765db5cd11",
+      "scene": 59,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_59_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_59_3.ARW",
+      "size": 85541888,
+      "sha256": "e58fdf8f2d34ce30ded21df7a3f5405b36b7cb7d3459e1939255c0153712aad5",
+      "scene": 59,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_59_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_59_4.ARW",
+      "size": 85541888,
+      "sha256": "7dafc93e77279889b3ee79eb213a09d3b610d55338062ccc2e6a351fb88cc2cc",
+      "scene": 59,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_60_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_60_1.ARW",
+      "size": 85734400,
+      "sha256": "3acba29050f993709af80c639a86d6b66767dc56222aea243dde615ec2e27c6c",
+      "scene": 60,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_60_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_60_2.ARW",
+      "size": 85734400,
+      "sha256": "98a0a95501c1d32824423a0e0321a162b61fb0cd66dcf7e031ebe0c8acbf7cb6",
+      "scene": 60,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_60_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_60_3.ARW",
+      "size": 85734400,
+      "sha256": "7eff53cd1883a3e801ba535281684dc24089e5e4d1d5c3417652c89527f11f12",
+      "scene": 60,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_60_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_60_4.ARW",
+      "size": 85734400,
+      "sha256": "d5ac1939f04793d4406354725f6f703cdd4b25773b29136866187368c63e3f2b",
+      "scene": 60,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_61_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_61_1.ARW",
+      "size": 85640192,
+      "sha256": "745303560899f8d9466eb2219bfd42650924df886a197650b8faa14fc1d86537",
+      "scene": 61,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_61_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_61_2.ARW",
+      "size": 85640192,
+      "sha256": "2cab7fe932bb03c83f0795a33d284d2d0b9488e7cfd993148275d4c905f1ebb8",
+      "scene": 61,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_61_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_61_3.ARW",
+      "size": 85640192,
+      "sha256": "5f9a68041a1b0c371114f326d828ca1a419dbbfec5485910279c3f2428ab79b8",
+      "scene": 61,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_61_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_61_4.ARW",
+      "size": 85640192,
+      "sha256": "818c7a7dd2d33ccbe66ee4deaa3c88665130d850296889e1e7477d5211d33273",
+      "scene": 61,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_62_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_62_1.ARW",
+      "size": 86139904,
+      "sha256": "648b53ca9f236061a8c7dd82923913c4f9f24c4b2d912fb5b7b0d8d56bbb7768",
+      "scene": 62,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_62_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_62_2.ARW",
+      "size": 86139904,
+      "sha256": "39d90d3fcd21afa840f2c9c257577a97ef9f114a286bec7aee59dcc41e756085",
+      "scene": 62,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_62_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_62_3.ARW",
+      "size": 86135808,
+      "sha256": "4ed465c97549b95cbb0d86d8ee03667c79e79e0c720232ad7a08f793d43daef3",
+      "scene": 62,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_62_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_62_4.ARW",
+      "size": 86139904,
+      "sha256": "95494e97714c3758a1e4740aec3eede5cac3993c29312eaaafdf7996405722f2",
+      "scene": 62,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_63_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_63_1.ARW",
+      "size": 86131712,
+      "sha256": "8faad546d7e1897b33dae8d3f66be92e7c7aec692c29ea3733bd715be9ab1951",
+      "scene": 63,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_63_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_63_2.ARW",
+      "size": 86131712,
+      "sha256": "8822e882902f1d79fb45e6a6f659cbc4db387bf45f861241319e46f4c04b09d2",
+      "scene": 63,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_63_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_63_3.ARW",
+      "size": 86131712,
+      "sha256": "8d355e4f1d79e494dff959218d24d4ce2ffd8f4f1729cdc491684c9d6f4c97d0",
+      "scene": 63,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_63_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_63_4.ARW",
+      "size": 86131712,
+      "sha256": "69344811006dc00d52586b5e769d7322740c60e3a41075bc43c80076e2b65bbe",
+      "scene": 63,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_64_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_64_1.ARW",
+      "size": 85894144,
+      "sha256": "cbded32b8e83c2227cea3c24bbd15011ec1930a2279ccc0dafafbc22ec2a8b97",
+      "scene": 64,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_64_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_64_2.ARW",
+      "size": 85894144,
+      "sha256": "3052934109d750f17e015f96b0dede6340fe074a2fc200f21cbff1ab4058fa73",
+      "scene": 64,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_64_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_64_3.ARW",
+      "size": 85898240,
+      "sha256": "3b42949771ae121fa503d8684f991d6b02ffb04187ef47a9c8b44e24c7327b13",
+      "scene": 64,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_64_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_64_4.ARW",
+      "size": 85898240,
+      "sha256": "c61851bfc5a1c2412437320066a181ae0f9383c1ccef8bdc1d52e95894fef054",
+      "scene": 64,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_65_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_65_1.ARW",
+      "size": 85550080,
+      "sha256": "dacc1af209ec1eb32006c3aed81653b251b8c378df4b373444b73c8f5cb36b4d",
+      "scene": 65,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_65_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_65_2.ARW",
+      "size": 85550080,
+      "sha256": "45a2e7f2c9e0bfa697a50d51aea62fd8317cacad37099dd1c8c5e4066ca84e78",
+      "scene": 65,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_65_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_65_3.ARW",
+      "size": 85550080,
+      "sha256": "d3248f2bdd34e9e8310770ce337eb070bf7af1d6be324d99d2e79baafab8abeb",
+      "scene": 65,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_65_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_65_4.ARW",
+      "size": 85550080,
+      "sha256": "c0d1a92980834542f7a55a453095a89ab33f4fed162adb3c311afed61e31d3b0",
+      "scene": 65,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_66_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_66_1.ARW",
+      "size": 86111232,
+      "sha256": "a4dfb02b2a1a4d51996a6d09eab8a95d5d7111f6d1d04d23786cb8abd1263296",
+      "scene": 66,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_66_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_66_2.ARW",
+      "size": 86111232,
+      "sha256": "e9b289b72416267b7bf283875a64049302394aaa5226310ad7852dd4952807eb",
+      "scene": 66,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_66_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_66_3.ARW",
+      "size": 86111232,
+      "sha256": "053259048f64078dfeb1ec1a78c341a06f748cf128712471769dc97423a97bb7",
+      "scene": 66,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_66_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_66_4.ARW",
+      "size": 86111232,
+      "sha256": "d4da39a647736468e2e3174caa69312d14bd8531395d0d581b7c24af5592eb02",
+      "scene": 66,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_67_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_67_1.ARW",
+      "size": 86004736,
+      "sha256": "177e183db696fd9c55efc2ec88b80debe418fd0019eb1e31de77ff2ebca4a2bf",
+      "scene": 67,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_67_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_67_2.ARW",
+      "size": 86004736,
+      "sha256": "1721c04b9ff434220d07ea00484465b37dfc553134d2be086445d4723113fe4d",
+      "scene": 67,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_67_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_67_3.ARW",
+      "size": 86004736,
+      "sha256": "74e984f37252790335f16c75abe2925cd4e07874d4a7cfd618a3455b8c73e464",
+      "scene": 67,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_67_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_67_4.ARW",
+      "size": 86004736,
+      "sha256": "66f5e381386feef076fcc2c29506917e49c583a63801cf612d4a877ab030308d",
+      "scene": 67,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_68_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_68_1.ARW",
+      "size": 85705728,
+      "sha256": "f85599cab1c9834c5c468a05331896b5883ac0ed857c35e852be78696f0c232a",
+      "scene": 68,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_68_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_68_2.ARW",
+      "size": 85705728,
+      "sha256": "4c9e5b372cde7e4563970afb8fb979108aeff9c4d7f4e8d55655c9935bfa0bfa",
+      "scene": 68,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_68_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_68_3.ARW",
+      "size": 85705728,
+      "sha256": "37d48ef678271a6fc4db4358caa74d122d8e8968ea428b1f6590d21d7f81a434",
+      "scene": 68,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_68_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_68_4.ARW",
+      "size": 85705728,
+      "sha256": "8e77080230f959f31a5bd9576d1c6b853ea01a3b68f7e370ffe9b4f170ba3b4a",
+      "scene": 68,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_69_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_69_1.ARW",
+      "size": 85853184,
+      "sha256": "f10cb1a29abfcb1e0456f5c19a7844c6ecbea2f53b386273800aab42644f990e",
+      "scene": 69,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_69_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_69_2.ARW",
+      "size": 85853184,
+      "sha256": "32fdd56973739baaae3a75a6aae0975d0753527666ee01f92114752b02707a23",
+      "scene": 69,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_69_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_69_3.ARW",
+      "size": 85853184,
+      "sha256": "def0acae8e6da51429e80bd3a5b6d03f35bf18895af3dde3280bfa23c27e4c40",
+      "scene": 69,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_69_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_69_4.ARW",
+      "size": 85853184,
+      "sha256": "a4945ba8d392044f306887150d95688fb8e2d9821e9f4cf41ba9d2317ed1b414",
+      "scene": 69,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_70_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_70_1.ARW",
+      "size": 85894144,
+      "sha256": "1f113d46ae8c308730906615fe3675cd7e648de3dc8209b095d42b46498854c2",
+      "scene": 70,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_70_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_70_2.ARW",
+      "size": 85898240,
+      "sha256": "f495de1c992f3d02ab41600ffda2822d5b18f70f7ace5f13a30b306f7e5fa270",
+      "scene": 70,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_70_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_70_3.ARW",
+      "size": 85898240,
+      "sha256": "ed251395d5c4995945ac48e98612e15a3d42d1e6bd88bedc84e0a367e5f00fae",
+      "scene": 70,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_70_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_70_4.ARW",
+      "size": 85894144,
+      "sha256": "cbb66defbc84877693b1a8e5faa1f355f0846ca5c0c20b3f59c950c5fd5205fc",
+      "scene": 70,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_71_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_71_1.ARW",
+      "size": 85959680,
+      "sha256": "5ee64b43146adec3f4258e425b6d38e8ebf9b8e14251aeb39914a9feb318ec82",
+      "scene": 71,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_71_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_71_2.ARW",
+      "size": 85959680,
+      "sha256": "24d7ef75e0be3fae822ddae82c1c0294c25c15b14cf16d636499990bd568ef07",
+      "scene": 71,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_71_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_71_3.ARW",
+      "size": 85959680,
+      "sha256": "17ee0765682c95ee648c364d7dfba24472551a5cae0e60beac0f41afe6c6657a",
+      "scene": 71,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_71_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_71_4.ARW",
+      "size": 85959680,
+      "sha256": "7e59d6671df23ad04077484cb7c1aaeb48b4fc59a99941adc1d9597d595e712f",
+      "scene": 71,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_72_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_72_1.ARW",
+      "size": 85775360,
+      "sha256": "f5a5471f56209035a822c0a1b601174e91de8831a7dc008a5b966c2aefc2456e",
+      "scene": 72,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_72_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_72_2.ARW",
+      "size": 85775360,
+      "sha256": "14cfd3e0860ea37c220641e1839301f0b695cc494f1aa6f316d886be07cc9c14",
+      "scene": 72,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_72_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_72_3.ARW",
+      "size": 85775360,
+      "sha256": "a8900e78c7aeb7f0534e35c716b944b9f9630bc04d0cb0cd8fc344df5c4bc958",
+      "scene": 72,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_72_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_72_4.ARW",
+      "size": 85775360,
+      "sha256": "be47bc1ce2c2435afdf8088e42ececf0bda0c62901ec81141b3b40895a10e80f",
+      "scene": 72,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_73_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_73_1.ARW",
+      "size": 85963776,
+      "sha256": "85c78da3f59ac67fb4d44cec039d2fc9d6ba85a31148972dbc3b2235e6606272",
+      "scene": 73,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_73_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_73_2.ARW",
+      "size": 85963776,
+      "sha256": "7b1022f2a65b3005b4f38cc1936e9b27aae3ebfe561e4128ff4d624fa0bc2a19",
+      "scene": 73,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_73_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_73_3.ARW",
+      "size": 85967872,
+      "sha256": "a2291764841e0a992e40c43762410c3c4c7901eeac935d38fe59d3474d8c3b6c",
+      "scene": 73,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_73_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_73_4.ARW",
+      "size": 85967872,
+      "sha256": "4e25f4bfd4d2c7d2ab54a95eca73ba1696cf8c66635eacd006c53ec639e16c92",
+      "scene": 73,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_74_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_74_1.ARW",
+      "size": 85779456,
+      "sha256": "3f41f9bcc43a4072e2e558e3fe29cc274b514e17979df86440ec176bd6256e42",
+      "scene": 74,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_74_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_74_2.ARW",
+      "size": 85779456,
+      "sha256": "183a1d0da87a21d49f3e1986574875bdecf2b9af6026bcc513c99838ecdbae27",
+      "scene": 74,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_74_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_74_3.ARW",
+      "size": 85779456,
+      "sha256": "8883e66d11c56ba318a0ac242e9f0ce33d033164ee4d5fe226b57a9b98a28f4c",
+      "scene": 74,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_74_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_74_4.ARW",
+      "size": 85779456,
+      "sha256": "1ac4b2a0558988a24fe58a87c00dde07ac9cfb69ca428920f8bae569f179d498",
+      "scene": 74,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_75_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_75_1.ARW",
+      "size": 85615616,
+      "sha256": "b50bce6a8b7fe99221a09beecab628f559fe6c4ee620321e568a84979d1d5cba",
+      "scene": 75,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_75_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_75_2.ARW",
+      "size": 85615616,
+      "sha256": "a3e573436cf6eac965d5da10fc52bc8d6c37f2ffb8368cedd91cd7c8a637fbd5",
+      "scene": 75,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_75_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_75_3.ARW",
+      "size": 85615616,
+      "sha256": "d5891efdb939f340193730b6b6b662875ab3c94195225018cee5321f3bf30956",
+      "scene": 75,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_75_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_75_4.ARW",
+      "size": 85615616,
+      "sha256": "c46fef46eed1189a243d7dca3846ccdb19c869da05827c08997c2b7c844373f3",
+      "scene": 75,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_76_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_76_1.ARW",
+      "size": 85632000,
+      "sha256": "2f1431a843293bdc84d16cc672044a418bdd6cc623345254d18d63b8c53f41d9",
+      "scene": 76,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_76_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_76_2.ARW",
+      "size": 85632000,
+      "sha256": "a18d748553b321e1e8ac4c022988491f0939e6870537c81046d4320ec1c45d1d",
+      "scene": 76,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_76_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_76_3.ARW",
+      "size": 85632000,
+      "sha256": "7268e5a53f0da3f40dc176cb87b0a32041b25be963eb1245569a884b10f08be2",
+      "scene": 76,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_76_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_76_4.ARW",
+      "size": 85632000,
+      "sha256": "fa1de8dbcdf921bab2ae081e306fc1a6aab3f68d7b38db73a72197a6b14206a6",
+      "scene": 76,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_77_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_77_1.ARW",
+      "size": 85701632,
+      "sha256": "1628cd06225528f7d98c209089b1d9a85e71a304c517dbb73598f5d09eda6d66",
+      "scene": 77,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_77_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_77_2.ARW",
+      "size": 85701632,
+      "sha256": "c44c490ab851d61137575502034f28279249421ec2c97e92296ef4dcaa10b1ee",
+      "scene": 77,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_77_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_77_3.ARW",
+      "size": 85701632,
+      "sha256": "dd3667f4b51f08cb139768b98f03e687127024a296372bfd48f892491266511a",
+      "scene": 77,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_77_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_77_4.ARW",
+      "size": 85701632,
+      "sha256": "bfeb4e608bccadb8477e91764c90271d175e1b4dbf5beef16ef07ba57bacfde0",
+      "scene": 77,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_78_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_78_1.ARW",
+      "size": 85844992,
+      "sha256": "b6a5584a3cd57518e18394f5dad492cf2320c31db4550bc870d657853fbeb0c2",
+      "scene": 78,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_78_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_78_2.ARW",
+      "size": 85844992,
+      "sha256": "cf3aef95f98d7a9ef4062efb94f75f95168d84bfd7c3986f66def9f8486dea9a",
+      "scene": 78,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_78_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_78_3.ARW",
+      "size": 85844992,
+      "sha256": "1dc03a123784d5dc554664f4784bc091d9aa5a3416b04c920cb79b220e32e435",
+      "scene": 78,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_78_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_78_4.ARW",
+      "size": 85844992,
+      "sha256": "c2b33078be6136131c4da72c02568c6a3ce778484f831be92fa43e788e4f7291",
+      "scene": 78,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_79_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_79_1.ARW",
+      "size": 85832704,
+      "sha256": "fe288de8381b5750561472628756244bfaa042754820cf625fd31bf32b52896b",
+      "scene": 79,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_79_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_79_2.ARW",
+      "size": 85832704,
+      "sha256": "0d55065549bb8b5a8657898251266482d345facf324599476415d4b27fce4322",
+      "scene": 79,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_79_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_79_3.ARW",
+      "size": 85832704,
+      "sha256": "c0fd12e64445c49fd7f17750e302b571198a4e537c3a649b86dd24c21bd4f66a",
+      "scene": 79,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_79_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_79_4.ARW",
+      "size": 85832704,
+      "sha256": "6cc98b329cbca3acab66d681db2b36593b638613223c8fac0585b96c743d6a94",
+      "scene": 79,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_80_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_80_1.ARW",
+      "size": 86131712,
+      "sha256": "acc730f08916ed27699707a978cfecf8df777a5678f4164aee24b51f6f6dab75",
+      "scene": 80,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_80_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_80_2.ARW",
+      "size": 86131712,
+      "sha256": "8c7612ce51d5b84dc77607e1c31b0386b2bdfb4d4a023dca73ff79f2f227aa32",
+      "scene": 80,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_80_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_80_3.ARW",
+      "size": 86131712,
+      "sha256": "87a094eeb7f0039cc972fad4a518cce03e1bcf50adf17526e7ac37d3c0d03fe7",
+      "scene": 80,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_80_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_80_4.ARW",
+      "size": 86131712,
+      "sha256": "f0cccb1b4c709fcf04ac4f7bb730b0fa9a000f975c17ed85eb5fe82e533b0ae4",
+      "scene": 80,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_81_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_81_1.ARW",
+      "size": 85931008,
+      "sha256": "746b030b18d6e694426f85efa218a5b3c902ffc31c76369e92285d04d602e3af",
+      "scene": 81,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_81_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_81_2.ARW",
+      "size": 85931008,
+      "sha256": "324518a7fc89504c5abb9423152dabe6aa7d4857713ee5311538aa0e72c9593f",
+      "scene": 81,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_81_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_81_3.ARW",
+      "size": 85931008,
+      "sha256": "4493dff29ad4ce22e3da5d29ca2dd13968e9effa9a0e0a80d33b71100fc055e4",
+      "scene": 81,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_81_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_81_4.ARW",
+      "size": 85931008,
+      "sha256": "892d73c84958446cf23cfa32f5022e8d6c00bddb829c67d936c4d30b31883ae3",
+      "scene": 81,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_82_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_82_1.ARW",
+      "size": 85992448,
+      "sha256": "0a01e0c25115585b297735004221a33a01a89b52a8dc7ef68ea5eb2a1f03b464",
+      "scene": 82,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_82_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_82_2.ARW",
+      "size": 85988352,
+      "sha256": "824d98488b4d51cf3c0c11e6a57d1ee1ea06c95f45e2c45bd1fdf8f283314adc",
+      "scene": 82,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_82_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_82_3.ARW",
+      "size": 85992448,
+      "sha256": "d1f03f26d0dfd8057f36a9b9f6bc71428b3d90be654b8b9bff4cd5087369bd1d",
+      "scene": 82,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_82_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_82_4.ARW",
+      "size": 85992448,
+      "sha256": "dd97a778bd1e64c5c017eb8b6037a52b3538204b2991ef3a207df2bb289a2d7e",
+      "scene": 82,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_83_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_83_1.ARW",
+      "size": 85570560,
+      "sha256": "ccd82ec15a941be193b1670dad53d272243002f458104a24b42b8edb066cbfab",
+      "scene": 83,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_83_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_83_2.ARW",
+      "size": 85570560,
+      "sha256": "fbc160e96e64a2f7e9f6e1e44137ab519cd2d5e4661a6f2535e9c19d734d2693",
+      "scene": 83,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_83_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_83_3.ARW",
+      "size": 85570560,
+      "sha256": "7668ba377b329c8907474edda33fb7842d60d0e405a3f6bdf52f1cd518593462",
+      "scene": 83,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_83_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_83_4.ARW",
+      "size": 85570560,
+      "sha256": "9562ea3143fb73be91b5d698e92419a772da9e105e7178cd328015cd05a5fa61",
+      "scene": 83,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_84_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_84_1.ARW",
+      "size": 85750784,
+      "sha256": "79b8c7114995bade054fae190de0f65051e70c9e55a215256d843e7a01e97eb8",
+      "scene": 84,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_84_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_84_2.ARW",
+      "size": 85750784,
+      "sha256": "3cf59ff6c1cba73be64c01718d28bfb6cf37f853321632e83b1658b1410a4d27",
+      "scene": 84,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_84_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_84_3.ARW",
+      "size": 85750784,
+      "sha256": "26174e698f54fb71d75ed6cdcc1c23d85f96c664172e04c7cc1fe2b6ad76161d",
+      "scene": 84,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_84_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_84_4.ARW",
+      "size": 85750784,
+      "sha256": "3a9fb22537c3a1b4ba68bba962c91e4fafe77942d7877c7d8d23e5f1eadfc7b2",
+      "scene": 84,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_85_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_85_1.ARW",
+      "size": 85799936,
+      "sha256": "f442eaa351f60d3b8e13b4441f4e294c48716cb51349e3aa918ade259ed83a8d",
+      "scene": 85,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_85_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_85_2.ARW",
+      "size": 85799936,
+      "sha256": "0b8efc2b86f7d6d68e373ceb970a621c406375bd9f80fbfea9a55aab6b8fe231",
+      "scene": 85,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_85_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_85_3.ARW",
+      "size": 85799936,
+      "sha256": "689ee39308f8c4ff1778a4b30ff2960452c90c91087ab5ac04421221e401309c",
+      "scene": 85,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_85_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_85_4.ARW",
+      "size": 85799936,
+      "sha256": "338234189838c8f3320846a793033b68bb2c4f11e7ef43c783886292f26fd180",
+      "scene": 85,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_86_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_86_1.ARW",
+      "size": 85939200,
+      "sha256": "f5de04688b4f86236ad1540400a2974469d33890251acc87eb0054bf21d100ad",
+      "scene": 86,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_86_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_86_2.ARW",
+      "size": 85939200,
+      "sha256": "92008fade2ac3c502b83b5df4eeda11c7e9157a8ba80abb21ebc2446af32f999",
+      "scene": 86,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_86_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_86_3.ARW",
+      "size": 85939200,
+      "sha256": "a0dd8633f6c8102896861c33b15715b37d3af15524801e2b3e28e286a7a1f9da",
+      "scene": 86,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_86_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_86_4.ARW",
+      "size": 85939200,
+      "sha256": "d2949ed73dd595bdf669a5ffbbbc01bb56502dfb7e06a63598043b3d3f84dca1",
+      "scene": 86,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_87_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_87_1.ARW",
+      "size": 85648384,
+      "sha256": "2a936a8aad72402b0e93895d68abfbe10c06088543afce115b0edfdfb07c1e3e",
+      "scene": 87,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_87_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_87_2.ARW",
+      "size": 85648384,
+      "sha256": "1a0a8e77073dbf69b74e2abe19f2642158bd7a84582848b475f4d20e4008dc73",
+      "scene": 87,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_87_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_87_3.ARW",
+      "size": 85648384,
+      "sha256": "83db4440ff4268919676a027ba809977b00074831436861cc3a44f131baca5fe",
+      "scene": 87,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_87_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_87_4.ARW",
+      "size": 85648384,
+      "sha256": "9ce4529b48282c2291b5ba49168f932db582f617d9f6018259d02e613747e41d",
+      "scene": 87,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_88_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_88_1.ARW",
+      "size": 86131712,
+      "sha256": "ce86920d196dde6b111d079a870cd4d19b43cfc434da8ceb2652b24bd0595fe3",
+      "scene": 88,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_88_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_88_2.ARW",
+      "size": 86131712,
+      "sha256": "944a674a121adf6c25ff3d9830bd3d828c9985f66a95309b91a01715f7c60b88",
+      "scene": 88,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_88_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_88_3.ARW",
+      "size": 86131712,
+      "sha256": "98223cd70534901b6b08884e03092c8989a03b923ccbbe56fbd97482ed3fc295",
+      "scene": 88,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_88_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_88_4.ARW",
+      "size": 86131712,
+      "sha256": "813c0eb588432477e3c7fcdd5535545bf95723d87e24f5c160f4c3a38a6d4eb5",
+      "scene": 88,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_89_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_89_1.ARW",
+      "size": 85767168,
+      "sha256": "ef4e0ef56f4ca061331870c203c4b4ac8371788dd8f8ac8e520807efc7d3779c",
+      "scene": 89,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_89_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_89_2.ARW",
+      "size": 85763072,
+      "sha256": "929acee6169f901115e96319e10c346f7731b9b571624a98e61cbd1e332ae94a",
+      "scene": 89,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_89_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_89_3.ARW",
+      "size": 85767168,
+      "sha256": "82f6225be8bdda1d6dd7c80de3c1d49b3be32f2dcd5fc0ef641c5f9a4bc17563",
+      "scene": 89,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_89_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_89_4.ARW",
+      "size": 85767168,
+      "sha256": "44db828824b7618a16e5521cdd54fe07e2e0be7b747a8c268ffdd080eb4828af",
+      "scene": 89,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_90_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_90_1.ARW",
+      "size": 85861376,
+      "sha256": "ede51f74e8b4594fb7377e8d99ad4a4bb80e39e77edc8f0e522d916f3189e2b9",
+      "scene": 90,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_90_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_90_2.ARW",
+      "size": 85861376,
+      "sha256": "2abc077aa983221e2ff91dddbf0de14aee4231bf389a2c2ed1dd28b0fc061855",
+      "scene": 90,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_90_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_90_3.ARW",
+      "size": 85861376,
+      "sha256": "be9addf0b855c8173a2fbcc6110e6ff19542b1fdff9af60a392a0959cf95bb98",
+      "scene": 90,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_90_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_90_4.ARW",
+      "size": 85861376,
+      "sha256": "5407fb4989e496064d1f439d1bfdb66854ca6801a62b0747ca15d9a331cbcfdd",
+      "scene": 90,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_91_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_91_1.ARW",
+      "size": 86176768,
+      "sha256": "949ebedf9e19d482c745585e4a9eaf5f5511cfc40277b2f525c7f222d837ea72",
+      "scene": 91,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_91_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_91_2.ARW",
+      "size": 86176768,
+      "sha256": "cbbc0b4cb399d5328bdfd6573519222895024f394378ca98f3f2acf6a816dfb3",
+      "scene": 91,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_91_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_91_3.ARW",
+      "size": 86176768,
+      "sha256": "f447b22401e9de037f3ae08f341579c2849e10d959398624f337115440ee32e5",
+      "scene": 91,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_91_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_91_4.ARW",
+      "size": 86176768,
+      "sha256": "26833cb219fdbc6a929d4807da5bfb5f26dcc50865dbd6d2a29fd59499879299",
+      "scene": 91,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_92_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_92_1.ARW",
+      "size": 86086656,
+      "sha256": "d19b5bfa9ca66a0dad8ba4c0a4e07d38200d697ae8ecda0b3e92082515820d4c",
+      "scene": 92,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_92_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_92_2.ARW",
+      "size": 86086656,
+      "sha256": "1f15ff41fb6fce26b3e6c6ea23ef68a6ebe335421114e6073b9190a4d31e4f41",
+      "scene": 92,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_92_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_92_3.ARW",
+      "size": 86086656,
+      "sha256": "89d6da227177fc525ed725e8552e258437e10a0ee318f0c572a0679751786801",
+      "scene": 92,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_92_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_92_4.ARW",
+      "size": 86086656,
+      "sha256": "d092951970bb5d92bcf7acd312446a974f1d99e29518b70a656ae9283aac672d",
+      "scene": 92,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_93_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_93_1.ARW",
+      "size": 86295552,
+      "sha256": "39378e2c3e904d27b3b96aa77cf12c9fa8a817d92bfbfcd4320904bc4bef287c",
+      "scene": 93,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_93_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_93_2.ARW",
+      "size": 86295552,
+      "sha256": "1a73c1214ec9429fc1d545ebf072f8f9d815ac70e2855e49968a17f011ffe28b",
+      "scene": 93,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_93_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_93_3.ARW",
+      "size": 86295552,
+      "sha256": "b867e0e60bd047a44c57874eb77317f7c812d1159567c19eadad415a28c6b609",
+      "scene": 93,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_93_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_93_4.ARW",
+      "size": 86295552,
+      "sha256": "a7063194fb95ef6d548907e8b51236f50cd3245c3b4b710771ffe6672e8350d8",
+      "scene": 93,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_94_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_94_1.ARW",
+      "size": 85939200,
+      "sha256": "05818fa44fe901fdcebe3acfc9a2a10f6ae91867294c23ad28122aa92a3aae10",
+      "scene": 94,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_94_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_94_2.ARW",
+      "size": 85939200,
+      "sha256": "ebd315de8ed44a6e071f4758b149fa32317c17dba278fcd270592f8c654df559",
+      "scene": 94,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_94_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_94_3.ARW",
+      "size": 85939200,
+      "sha256": "68de6c64f3fde0db1d3bb6eab3ee1abbf0149c699f40076a9b0a8ec9122f5177",
+      "scene": 94,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_94_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_94_4.ARW",
+      "size": 85939200,
+      "sha256": "6dcd7b035a3e60ea4c616f027c7d88dc7dfea66285b9c0a5610f965b22479ea5",
+      "scene": 94,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_95_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_95_1.ARW",
+      "size": 85566464,
+      "sha256": "a0e1fce9434c28a882e43f72edbbbc4d3ad412c45f9afae62e0364a4858ae95b",
+      "scene": 95,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_95_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_95_2.ARW",
+      "size": 85566464,
+      "sha256": "88d2b5f06dddf344b5287d6e88342e03c73da958e8ff4db4e0f5750f533f598a",
+      "scene": 95,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_95_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_95_3.ARW",
+      "size": 85566464,
+      "sha256": "dc80fec5a5e0cc8bbab1705dee3f03687bd559f23f57101c64da9db2639af4ad",
+      "scene": 95,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_95_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_95_4.ARW",
+      "size": 85566464,
+      "sha256": "46f6413ee51167c10020e4771cd557a4e07ccd59b90d6c281836ead20db79911",
+      "scene": 95,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_96_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_96_1.ARW",
+      "size": 85984256,
+      "sha256": "b74b3967ebde7c5bee37fa4a370f9b69e7115fdd6733251336557bafd5c4eff5",
+      "scene": 96,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_96_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_96_2.ARW",
+      "size": 85984256,
+      "sha256": "b722f1157f0650ed4229ccb13311a3755a3f5e3c496c94d4ad67bbb4875c232b",
+      "scene": 96,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_96_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_96_3.ARW",
+      "size": 85984256,
+      "sha256": "ac965c97db4b724d4af791e6bb95606414e90e5c92eabdfbc62a8b6dea27ea19",
+      "scene": 96,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_96_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_96_4.ARW",
+      "size": 85984256,
+      "sha256": "e7a98210aae3cdae407510b1339c4938fd8666f6b325f83abfc94cf7dd752705",
+      "scene": 96,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_97_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_97_1.ARW",
+      "size": 85992448,
+      "sha256": "c031f23025528d07f9e8d04539954d97e7fa193db82bd21defd67cd0e1a0b577",
+      "scene": 97,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_97_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_97_2.ARW",
+      "size": 85988352,
+      "sha256": "22791d0e2ba99d695cf9ac7745ff0eaf9c562c31f761326d3d46bf65f03bd4de",
+      "scene": 97,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_97_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_97_3.ARW",
+      "size": 85988352,
+      "sha256": "c7b2b84ef513d6a375ad36c94b32e7388c73630d9312dc37605f19d8f8a4cfe6",
+      "scene": 97,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_97_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_97_4.ARW",
+      "size": 85992448,
+      "sha256": "e9b185b08339bc89dc9f50a09d2e640fd5f708d1c84b082f9a3b805dcfc85252",
+      "scene": 97,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_98_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_98_1.ARW",
+      "size": 85644288,
+      "sha256": "fb748712c0b104e89ed907096ce676f2758578f5756c3a7167d3a47519f548c9",
+      "scene": 98,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_98_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_98_2.ARW",
+      "size": 85644288,
+      "sha256": "435a62273c6a47d608e831aa916da86df7904470019fc7a6ce57d450af982bd5",
+      "scene": 98,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_98_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_98_3.ARW",
+      "size": 85644288,
+      "sha256": "a9079a3a6f98e7e6e6034e230feaaff6a75051c3bc12fcfde05ed0e660b57aa2",
+      "scene": 98,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_98_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_98_4.ARW",
+      "size": 85644288,
+      "sha256": "cc1622da7b9ed658211c35c059751f11c27fef91836b3f51ff52159d7a7db40b",
+      "scene": 98,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_99_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_99_1.ARW",
+      "size": 85918720,
+      "sha256": "1ccd89c9e968b97ea3c7847f0bbe1c0f7f8388574d2e7e8cdedda8f5f4a01eb7",
+      "scene": 99,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_99_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_99_2.ARW",
+      "size": 85918720,
+      "sha256": "a93394be0707962a80b4c0b8cedf92db12627d696b6698e01bb82675228b8908",
+      "scene": 99,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_99_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_99_3.ARW",
+      "size": 85918720,
+      "sha256": "6509b5bf2e79fa451a17da797a781a4a01d798d50fbfd1fb52c5bdf5e641613f",
+      "scene": 99,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_99_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_99_4.ARW",
+      "size": 85918720,
+      "sha256": "da35b0a30cf75b9dcbd4c261ac65d0b1a3f82fe7cc635f6b953455311808a233",
+      "scene": 99,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_100_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_100_1.ARW",
+      "size": 85521408,
+      "sha256": "f92d20d5698b31c5878ddd3e4327b44527406fb732335bbc765cf1551866a533",
+      "scene": 100,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_100_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_100_2.ARW",
+      "size": 85525504,
+      "sha256": "66bbef63e38aa466fa8c7860fd72af5b64210c43b08b352a6a654e4bf154a5e0",
+      "scene": 100,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_100_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_100_3.ARW",
+      "size": 85525504,
+      "sha256": "550867abfc79e3b24838c1a20187f49ec77f83b91837a6f8406890354fa4f55a",
+      "scene": 100,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_100_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_100_4.ARW",
+      "size": 85521408,
+      "sha256": "af600f4c66ec3500feb15d39e1c1d94bb1dae77d42a744f1a086aa0fdb13a0b0",
+      "scene": 100,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_101_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_101_1.ARW",
+      "size": 85943296,
+      "sha256": "d142dec0e3cc246ccf08fed29775ca1d666c1c5f0a9204610f18788fa8b83ab6",
+      "scene": 101,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_101_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_101_2.ARW",
+      "size": 85947392,
+      "sha256": "0cbc9b3487451921474e91c623b63e33a82a5b225fc9f802555df72785e43838",
+      "scene": 101,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_101_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_101_3.ARW",
+      "size": 85943296,
+      "sha256": "8d03ff9435e5fabd66b8ef194b2cfa9ddd1f036f2fbd03a97792c56d887acc03",
+      "scene": 101,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_101_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_101_4.ARW",
+      "size": 85943296,
+      "sha256": "a7e2ca005d1b816783a1a84dfb18a7804c09cb273ef24a69156263bd97414c85",
+      "scene": 101,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_102_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_102_1.ARW",
+      "size": 85922816,
+      "sha256": "d053e2bb6c5126e2138aceaf71cbcb10c872444238e09b05291d0348be85e11f",
+      "scene": 102,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_102_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_102_2.ARW",
+      "size": 85922816,
+      "sha256": "53437b587f4fb708a9538d6196384fe488dcc3eba9d99622b84d2de83ff17b05",
+      "scene": 102,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_102_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_102_3.ARW",
+      "size": 85922816,
+      "sha256": "f6d5da59b0c2a3773391fee34e94067038deac25bee65c12edc44e298975fdcb",
+      "scene": 102,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_102_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_102_4.ARW",
+      "size": 85922816,
+      "sha256": "56ac39ab4ffdec3db70e53872388f552cbabffa78844450a65038a4ffcf97d10",
+      "scene": 102,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_103_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_103_1.ARW",
+      "size": 85689344,
+      "sha256": "9b78195cbce5d969b664af9ebfde77706f2e467b510b2c026a33e09766a277f9",
+      "scene": 103,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_103_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_103_2.ARW",
+      "size": 85689344,
+      "sha256": "ecbb364e5690ec46d190b722bb1ad1d977622fa29baf68fd75afa7c94313ee00",
+      "scene": 103,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_103_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_103_3.ARW",
+      "size": 85689344,
+      "sha256": "069a00930bd5f3a44001c175fe42f7540717ee95c76fe59337fdba0b1e50f06a",
+      "scene": 103,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_103_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_103_4.ARW",
+      "size": 85689344,
+      "sha256": "14fa6262120032ea141c7971c5225a7207cf34f3d44e3c94c8adaf111e9518d9",
+      "scene": 103,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_104_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_104_1.ARW",
+      "size": 85775360,
+      "sha256": "c0b0dac8183ce730334f1c84432f2ada9be8250e20aa8adb8b634621d8394e4c",
+      "scene": 104,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_104_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_104_2.ARW",
+      "size": 85771264,
+      "sha256": "2de58f844838a31d3787bd7052ba346fe5b0d83b6cf02496970cc8b71518f4b5",
+      "scene": 104,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_104_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_104_3.ARW",
+      "size": 85771264,
+      "sha256": "749bc9c1648ae172f7f839e2373f94767284d224dd703ce94c446831ab5981a4",
+      "scene": 104,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_104_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_104_4.ARW",
+      "size": 85771264,
+      "sha256": "1839363f1b7f72aa0f835db6afce3d32e3ca7dc1052120d48adb9194a2827927",
+      "scene": 104,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_105_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_105_1.ARW",
+      "size": 85918720,
+      "sha256": "e0077e1f6a6a9001f5d1b6d5a7bfc9a96fe1885e17377dfae072f75355e9b2a9",
+      "scene": 105,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_105_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_105_2.ARW",
+      "size": 85918720,
+      "sha256": "14d35d66021f6f9d4cdfc9f5b12305133dfe1701a5d0d673c8d5fe3889945043",
+      "scene": 105,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_105_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_105_3.ARW",
+      "size": 85918720,
+      "sha256": "e08df81237d74478d09301ee5cd933b582b1d59d74e0450f790068b6521da1dc",
+      "scene": 105,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_105_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_105_4.ARW",
+      "size": 85918720,
+      "sha256": "d77f69ee56535f97320f4767d3285bc6e3284097c0357ff4b5b9c100c4a35e77",
+      "scene": 105,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_106_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_106_1.ARW",
+      "size": 86062080,
+      "sha256": "31340ceb78cd673e5962d9d3fcdefa8f71f02f63a0e7960125da81cae51dc48a",
+      "scene": 106,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_106_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_106_2.ARW",
+      "size": 86062080,
+      "sha256": "7bbf01790da1ef7f061c67c30a96b2e94b18f2d8b132760fde1453cd8179a205",
+      "scene": 106,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_106_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_106_3.ARW",
+      "size": 86062080,
+      "sha256": "9770a31c5e9ea8d55ef42c4d45d14a96b00ef91fa8533a3deaa3df45e748e648",
+      "scene": 106,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_106_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_106_4.ARW",
+      "size": 86062080,
+      "sha256": "14a8bb5741301e79513c579385793674cd4bdef346527e3387ab14e932e61b6e",
+      "scene": 106,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_107_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_107_1.ARW",
+      "size": 85844992,
+      "sha256": "0023b66b86a7792a9cb61b289c9e95f72db6990693d786fa3586b2237b054e27",
+      "scene": 107,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_107_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_107_2.ARW",
+      "size": 85844992,
+      "sha256": "488ada49c126ab3aa462f509d5bffa65205aa7c5a50febf3ad2b8b8a2a488bbd",
+      "scene": 107,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_107_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_107_3.ARW",
+      "size": 85844992,
+      "sha256": "c86b6c7a23aaa564aaf278c9bd749e82892bea5a88f77b7bf5a1810c8112af8d",
+      "scene": 107,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_107_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_107_4.ARW",
+      "size": 85844992,
+      "sha256": "be2ae78f1b814206b18289c81cf9620fe119d72703fd2bee6423b3c8fb904b29",
+      "scene": 107,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_108_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_108_1.ARW",
+      "size": 85722112,
+      "sha256": "6012a6efc865f982d53402b99deea9549c288042b54c165d5e0a74f093da29de",
+      "scene": 108,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_108_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_108_2.ARW",
+      "size": 85722112,
+      "sha256": "6614ca5e4f9c2aa01126d3267c90b5005053890229d3f7d66331fd98d7cab8e9",
+      "scene": 108,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_108_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_108_3.ARW",
+      "size": 85722112,
+      "sha256": "aeddf193b922e6c9d63478bd7eda8dad36e38527187229258b753dad6ddb1ead",
+      "scene": 108,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_108_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_108_4.ARW",
+      "size": 85722112,
+      "sha256": "3b2013d630a94ade36aee09b96ed96f61a7fe1d02460b6721934432bc699eac6",
+      "scene": 108,
+      "frame": 4
+    },
+    {
+      "name": "pixelshift_109_1.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_109_1.ARW",
+      "size": 85623808,
+      "sha256": "461108c0afd6fdd7744825b4dca5b5a3d4ceec7852b2ad8aaee191081d82c52a",
+      "scene": 109,
+      "frame": 1
+    },
+    {
+      "name": "pixelshift_109_2.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_109_2.ARW",
+      "size": 85623808,
+      "sha256": "a3789acb1d987b89ef97ce606d6017f2d2f4c9dbfb190f9e374b8b6d41242059",
+      "scene": 109,
+      "frame": 2
+    },
+    {
+      "name": "pixelshift_109_3.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_109_3.ARW",
+      "size": 85623808,
+      "sha256": "4ea8e61bd0da9dfa4286a227ef7acc25f9daae305bcb60eea5f6fce783307b16",
+      "scene": 109,
+      "frame": 3
+    },
+    {
+      "name": "pixelshift_109_4.ARW",
+      "path": "PixelShift200_RawFiles/ARW/pixelshift_109_4.ARW",
+      "size": 85623808,
+      "sha256": "d44d113396479832fdab74cbae3e71e9fb131f694be96d79196b4fefb8ae3918",
+      "scene": 109,
+      "frame": 4
+    }
+  ]
+}
